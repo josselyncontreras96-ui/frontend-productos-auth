@@ -3,6 +3,8 @@ import { useProducts } from "../hooks/useProducts";
 import Loading from "./ui/Loading";
 import ErrorMessage from "./ui/ErrorMessage";
 import SuccessMessage from "./ui/SuccessMessage";
+import Button from "./ui/Button";
+import Counter from "./ui/Counter";
 
 function Home() {
   const { products, success, loading, error, handleDelete } =
@@ -19,6 +21,10 @@ function Home() {
   return (
     <section>
       <h2>Listado de productos</h2>
+
+      <button>Probando...</button>
+      <Loading>Probando...</Loading>
+      <Counter/>
 
       {success && <SuccessMessage message={success} />}
 
